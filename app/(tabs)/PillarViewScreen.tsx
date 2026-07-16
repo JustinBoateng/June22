@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { FlatList, KeyboardAvoidingView, TouchableOpacity, View } from 'react-native';
+import { FlatList, KeyboardAvoidingView, TouchableOpacity, View, Pressable, Text } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons} from "@expo/vector-icons";
 
@@ -75,7 +75,18 @@ export default function PillarViewScreen() {
         style={tdStyles.Pillar_Styles.footer}
         behavior='padding'
         keyboardVerticalOffset={10}>
-          
+        
+        <Pressable onPress  = {() => alert('Button 1')}>
+          <Text style = {tdStyles.Pillar_Styles.footerButton}>Done Tudohs</Text>
+        </Pressable>
+
+        <Pressable onPress  = {() => alert('Button 2')}>
+          <Text style = {tdStyles.Pillar_Styles.footerButton}>Add Tudoh</Text>
+        </Pressable>
+
+        <Pressable onPress  = {() => alert('Button 3')}>
+          <Text style = {tdStyles.Pillar_Styles.footerButton}>Saved Tudohs</Text>
+        </Pressable>
 
       </KeyboardAvoidingView>
 

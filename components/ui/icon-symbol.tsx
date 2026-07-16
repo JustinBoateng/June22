@@ -20,6 +20,8 @@ const MAPPING = {
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
   'calendar': 'calendar-today',
+  'gear': 'settings',
+  'testtube.2': 'science',
 } as IconMapping;
 
 /**

@@ -15,7 +15,9 @@ export default function TabLayout() {
 
   return (
     <Tabs
+      initialRouteName='TestSite'
       screenOptions={{
+        // /initialRouteName: 'TestSite',
         tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
         headerShown: true,
         tabBarButton: HapticTab,
@@ -41,7 +43,14 @@ export default function TabLayout() {
         name="settings"
         options={{
           title: 'Settings',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="gear" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="TestSite"
+        options={{
+          title: 'TestSite',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="testtube.2" color={color} />,
         }}
       />
       <Tabs.Screen
